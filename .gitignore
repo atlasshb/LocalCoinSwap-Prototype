@@ -1,0 +1,5 @@
+# Isolated browser profile created at runtime next to the launcher
+profile/
+
+# Screenshots / scratch
+*.png
